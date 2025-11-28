@@ -1,0 +1,99 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        html,body{
+            background-color: #233;
+        }
+        #main{
+            display: flex;
+            flex-direction: column;
+            justify-content: center; 
+            align-items: center; 
+        }
+        label{
+            padding-right:60px ;
+            padding: 10px;  
+           
+        }
+        form{
+            background-color: aquamarine;
+            width: 500px;
+            margin-left: 500px;
+            border-radius: 30px;
+            
+        }
+      .abc{
+        height: 25px;
+        width: 250px; 
+        border-radius: 12px;
+       padding-left: 20px;
+    
+        }
+        input[type="submit"]{
+            background-color: darkgreen;
+            padding: 10px 30px;
+            margin: 20px;
+            border-radius: 10px;
+            color: aliceblue;
+            font-style:italic   ;
+            font-weight: bolder;    
+            font-size: 15px;
+           
+        }
+        .card{
+            /*  border: 2px solid red; */
+            padding: 30px 30px;
+            border-radius: 50px ;
+            display: inline-block ;
+           margin-top: 50px;
+           color: white ;
+           max-width: 300px;
+           background-color: black;
+        }
+        .profile{
+            width: 100px;
+            height: 100px;
+            /* background-color: red; */
+            border-radius: 500px;
+            overflow: hidden;
+        }
+        .profile img{
+            width: 100%;
+            height: 100%;
+            object-fit: cover   ;
+        }
+    </style>
+</head>
+<body>
+    <form id="main" action="">
+        <label for="Profile Pic">Profile Pic :</label>
+        <input class="abc"  type="text" placeholder="Enter Profile Pic" required>
+        <label for="fname">First Name :</label>
+        <input class="abc" type="text" placeholder="Enter First Name"required>
+        <label for="lname">Last Name :</label>
+        <input class="abc" type="text" placeholder="Enter Last Name" required>
+        <label for="phoneNum">Phone Number :</label>
+        <input class="abc" type="number" maxlength="10" pattern="[0-9]{10}" placeholder="Enter Phone Number" required>
+        <label for="age">Info :</label>
+        <input class="abc" type="text" placeholder="Enter Your Info "required>
+        <input type="submit">
+    </form>
+    <!-- <div class="card">
+        <div class="profile">
+           <img src="https://images.unsplash.com/photo-1488161628813-04466f872be2?w=600&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8MTR8fHBlb3BsZXxlbnwwfHwwfHx8MA%3D%3D"
+            alt="Broken img">
+        </div>
+        <h2>Abhishek </h2>
+        <h3>Yadav </h3>
+        <h4>9321571477</h4>
+        <p>Lorem ipsum dolor sit amet consectetur, adipisicing elit. Ipsa ratione quidem asperiores molestias beatae, aliquam laboriosam assumenda suscipit veniam, rem voluptatum architecto omnis tempora perferendis maiores adipisci aliquid. Dolorem, magni.</p>
+
+    </div> -->
+    <script src="./Submit_pro_2.js"></script>
+</body>
+</html>
